@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Vacuna Canina",
+    "description": "Protección contra enfermedades comunes en perros.",
+    "price": 45000,
+    "image": "img/vacuna.jpg"
+  },
+  {
+    "name": "Alimento Premium Perro",
+    "description": "Nutrición balanceada para perros adultos.",
+    "price": 90000,
+    "image": "img/perro1.jpg"
+  },
+  {
+    "name": "Arena para Gato",
+    "description": "Arena sanitaria absorbente y sin olor.",
+    "price": 30000,
+    "image": "img/gato1.jpg"
+  }
+]
